@@ -7,20 +7,24 @@ function isPrime(integer:number):string{
     {let count=0
         for(let i=0;i<integer/2;i++)
         {
-if(integer%2==0)
-{
-    count++
-}
+            if(integer%2==0)
+            {
+                count++
+            }
         }
         if(count>1)
         {
-            return `the given number ${integer} is Prime`
+            return `the given number ${integer} is not Prime`
         }
         else
         {
-            return `the given number ${integer} is not Prime`
+            return `the given number ${integer} is Prime`
         }
     }
 
     
 }
+
+console.log(isPrime(7))
+console.log(isPrime(199))
+console.log(isPrime(500))

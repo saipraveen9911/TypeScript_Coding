@@ -18,14 +18,15 @@ npx tsc --init
 
 1. TypeScript program to find Odd or Even number
 2. TypeScript program to find Prime number
-3. TypeScript program to find Fibonacci series up to a given number range
-4. TypeScript program to swap two numbers without using a third variable
-5. TypeScript program to find Factorial of a given Number
-6. TypeScript program to Reverse a Number
-7. TypeScript program to find Armstrong Number
-8. TypeScript program to find the number of digits in a given number
-9. TypeScript program to find Palindrome number
-10. TypeScript program to calculate the sum of digits of a number
+3. Typescript program to find all the prime numbers between 1 to n
+4. TypeScript program to find Fibonacci series up to a given number range
+5. TypeScript program to swap two numbers without using a third variable
+6. TypeScript program to find Factorial of a given Number
+7. TypeScript program to Reverse a Number
+8. TypeScript program to find Armstrong Number
+9. TypeScript program to find the number of digits in a given number
+10. TypeScript program to find Palindrome number
+11. TypeScript program to calculate the sum of digits of a number
 
 ## String Programs
 

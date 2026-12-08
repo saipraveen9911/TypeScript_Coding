@@ -7,7 +7,7 @@ function isEven(integer:number):string
     }
     else if (integer%2!=0 && integer>0)
     {
-        return `The given number ${integer} is Even`
+        return `The given number ${integer} is Odd`
     }
     else
     {

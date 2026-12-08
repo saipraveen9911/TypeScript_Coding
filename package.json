@@ -2,5 +2,8 @@
   "devDependencies": {
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "prettier": "^3.10.2"
   }
 }

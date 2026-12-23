@@ -57,7 +57,7 @@ npx tsc --init
 22. Find the first and last element of an ArrayList
 23. Sort an array without using an in-built method
 24. Remove duplicates from an array
-25. Remove duplicates from an ArrayList
+25. find the frequncy of number in array
 26. Find the missing number in an array
 27. Find the largest and smallest element in an array
 28. Search for an element in an array

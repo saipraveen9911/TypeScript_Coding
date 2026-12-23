@@ -1,8 +1,8 @@
 function missingNumber(num: number[]) {
   const mis: number[] = [];
   const num1 = new Set(sort(num));
-  const min = Math.min(...num);
-  const max = Math.max(...num);
+  const min = Math.min(...num1);
+  const max = Math.max(...num1);
 
   for (let i = min; i < max; i++) {
     if (!num1.has(i)) {

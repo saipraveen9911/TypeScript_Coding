@@ -53,18 +53,18 @@ npx tsc --init
 
 ## Array Programs
 
-1. Find common elements between two arrays
-2. Find the first and last element of an ArrayList
-3. Sort an array without using an in-built method
-4. Remove duplicates from an array
-5. Remove duplicates from an ArrayList
-6. Find the missing number in an array
-7. Find the largest and smallest element in an array
-8. Search for an element in an array
-9. Given an array containing integers and special characters, sum only the integers
-10. Find the minimum and maximum from an array
-11. TypeScript program to count odd and even numbers from a given array
-12. Given the input array [1,1,2,2,3,4,5,5,6,6], produce the output [3,4]
+21. Find common elements between two arrays
+22. Find the first and last element of an ArrayList
+23. Sort an array without using an in-built method
+24. Remove duplicates from an array
+25. Remove duplicates from an ArrayList
+26. Find the missing number in an array
+27. Find the largest and smallest element in an array
+28. Search for an element in an array
+29. Given an array containing integers and special characters, sum only the integers
+30. Find the minimum and maximum from an array
+31. TypeScript program to count odd and even numbers from a given array
+32. Given the input array [1,1,2,2,3,4,5,5,6,6], produce the output [3,4]
 
 ## Other TypeScript Program
 

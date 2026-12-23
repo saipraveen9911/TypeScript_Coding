@@ -9,6 +9,7 @@ function fibanacci(integer: number) {
       fibanaciNumbers.push(fibanaciNumbers[i - 2] + fibanaciNumbers[i - 1]);
     }
   }
+  
   return fibanaciNumbers;
 }
 

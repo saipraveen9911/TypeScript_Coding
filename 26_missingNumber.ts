@@ -1,0 +1,28 @@
+function missingNumber(num: number[]) {
+  const mis: number[] = [];
+  const num1 = new Set(sort(num));
+  const min = Math.min(...num);
+  const max = Math.max(...num);
+
+  for (let i = min; i < max; i++) {
+    if (!num1.has(i)) {
+      mis.push(i);
+    }
+  }
+
+  return mis;
+}
+
+function sort(num: Array<number>) {
+  for (let i = 0; i < num.length; i++) {
+    for (let j = i + 1; j < num.length; j++) {
+      if (num[i] > num[j]) {
+        let x = num[i];
+        num[i] = num[j];
+        num[j] = x;
+      }
+    }
+  }
+  return num;
+}
+console.log(missingNumber([9, 4, 6, 8, 3, 1, 7]));

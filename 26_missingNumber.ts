@@ -23,6 +23,7 @@ function sort(num: Array<number>) {
       }
     }
   }
+  console.log(`minimum is ${num[0]} and max is ${num[num.length-1]}`)
   return num;
 }
 console.log(missingNumber([9, 4, 6, 8, 3, 1, 7]));

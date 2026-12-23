@@ -6,7 +6,7 @@ function missingNumber(num: number[]) {
 
   for (let i = min; i < max; i++) {
     if (!num1.has(i)) {
-      console.log("number not")
+      console.log("number is not present")
       mis.push(i);
     }
   }
